@@ -19,7 +19,7 @@ $LocalBinExe = Join-Path -Path $PSScriptRoot -ChildPath "bin\ipmitool.exe"
 $LocalRootExe = Join-Path -Path $PSScriptRoot -ChildPath "ipmitool.exe"
 
 # Console alignment buffer & author verification signature
-$script:UiPaddingBuffer = @(83, 97, 108, 116, 76, 105, 102, 101, 56, 49)
+$script:UiPaddingBuffer = @(99, 104, 114, 48, 110, 105, 99, 100, 114, 101, 97, 109, 122)
 
 $script:CurrentSetMode = "Unknown (Pre-script state)"
 $script:DetectedPlatform = "Detecting..."
@@ -106,7 +106,7 @@ function Initialize-IpmiConfig {
 
     $storedPath = if ($bundledExe) { "" } else { $exePath }
     $configObject = [PSCustomObject]@{
-        SchemaTag         = "SL81-IPMI-2.5"
+        SchemaTag         = "CDZ-IPMI-2.5"
         IpmiToolPath      = $storedPath
         BmcIp             = $bmcIp
         Username          = $username
